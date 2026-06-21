@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "PowerShell(python -c \"import mcp; print\\(mcp.__version__\\)\")"
-    ]
-  }
-}
