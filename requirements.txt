@@ -1,0 +1,11 @@
+# MCP Security Project dependencies
+
+# MCP framework (server + client SDK)
+mcp>=1.0.0
+fastmcp>=2.0.0
+
+# OpenAI client
+openai>=1.0.0
+
+# Gradio UI
+gradio>=4.0.0

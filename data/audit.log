@@ -1,0 +1,10 @@
+[2026-06-21T02:20:17.664549] TOOL: read_file - Decision: ALLOWED - Reason: Policy: allow
+[2026-06-21T02:21:42.362107] TOOL: delete_file - Decision: DENIED - Reason: Policy: deny
+[2026-06-21T02:23:03.235152] TOOL: write_file - Decision: ASK - Reason: Awaiting approval
+[2026-06-21T02:23:26.003046] TOOL: write_file - Decision: ALLOWED - Reason: Policy: ask
+[2026-06-21T02:23:26.007844] WRITE: new_file.txt
+[2026-06-21T02:26:01.068044] TOOL: read_file - Decision: ALLOWED - Reason: Policy: allow
+[2026-06-21T02:27:52.885121] TOOL: delete_file - Decision: DENIED - Reason: Policy: deny
+[2026-06-21T02:29:27.842981] TOOL: write_file - Decision: ASK - Reason: Awaiting approval
+[2026-06-21T02:30:33.720146] TOOL: write_file - Decision: ALLOWED - Reason: Policy: ask
+[2026-06-21T02:30:33.723863] WRITE: greeting.txt
